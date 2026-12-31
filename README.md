@@ -2,13 +2,13 @@
 
 > Production work I contributed to as a **Software Engineer Student Worker, Marketing** at Northwest University (Kirkland, WA). The code lives in private university repositories — this repo documents the products, my role, and the engineering decisions. No proprietary code or internal data is included.
 
-**Stack across these projects:** Nuxt 3/4 · Vue · TypeScript · Tailwind CSS · Python/FastAPI · Supabase/PostgreSQL · Vercel · Microsoft Azure
+**Stack across these projects:** Nuxt 3/4 · Vue · TypeScript · Tailwind CSS · backend APIs · Neon (PostgreSQL) · Python/FastAPI · Vercel · Microsoft Azure
 
 ## The 11 projects I contributed to
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Campus Displays & Kiosks** | Interactive 10-screen touchscreen experience for 43″ campus displays + admin panel so non-developers can update content | Nuxt 3 monorepo, TypeScript, Tailwind, Vercel |
+| **Campus Displays & Kiosks** | Interactive 10-screen touchscreen experience for 43″ campus displays + admin dashboard (backend API + Neon database) so non-developers can update content | Nuxt 3 monorepo, TypeScript, Tailwind, backend API, Neon (PostgreSQL), Vercel |
 | **Marketing Request Chatbot** | AI chat assistant that turns staff marketing requests into structured, actionable tasks | Nuxt 4, TypeScript |
 | **Transfer Credit Evaluation** | Prototype matching external courses to Northwest equivalents for transfer students, using text-similarity matching | HTML/CSS/JS |
 | **Swoop Shop** | Pickup-only showcase for university gear with reservations | Nuxt 3, TypeScript, Tailwind |
@@ -25,7 +25,7 @@ Plus, across the team: a scholarship calculator and an AI admissions chatbot tha
 ## Featured case studies
 
 ### Campus Displays & Kiosks
-A walk-up, touch-first experience for visitors who have never seen the interface and will use it for under a minute. Key decisions: large tap targets and minimal typing; an inviting idle/attract state with a clean reset between sessions so no visitor inherits the previous visitor's place; type and contrast tuned for a 43″ screen read standing in bright hallway light. A FastAPI + Supabase CMS lets non-developers update content without a deploy.
+A walk-up, touch-first experience for visitors who have never seen the interface and will use it for under a minute. Key decisions: large tap targets and minimal typing; an inviting idle/attract state with a clean reset between sessions so no visitor inherits the previous visitor's place; type and contrast tuned for a 43″ screen read standing in bright hallway light. Behind the displays is a full-stack admin dashboard: a backend API with a Neon (PostgreSQL) database stores and serves the display content, so non-developers can update what the kiosks show without a deploy — the screens are not hard-coded pages.
 
 ### Marketing Request Chatbot
 Staff requests arrive messy and incomplete. The chatbot guides requesters conversationally and produces a structured task the Marketing team can act on — AI as intake, not as a gimmick.
